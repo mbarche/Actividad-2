@@ -1,0 +1,78 @@
+{
+  "instance_10": {
+    "destinations": 10,
+    "preparation_seconds": 0.011015200056135654,
+    "normalization_min": [
+      291.2164,
+      5.8844,
+      4.0
+    ],
+    "normalization_max": [
+      402.3998,
+      7.9818,
+      5.0
+    ],
+    "hypervolume_reference": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  "instance_15": {
+    "destinations": 15,
+    "preparation_seconds": 0.019334999844431877,
+    "normalization_min": [
+      305.0609,
+      9.3315,
+      4.0
+    ],
+    "normalization_max": [
+      419.9611,
+      12.088,
+      5.0
+    ],
+    "hypervolume_reference": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  "instance_20": {
+    "destinations": 20,
+    "preparation_seconds": 0.03128249989822507,
+    "normalization_min": [
+      317.2383,
+      11.3398,
+      4.0
+    ],
+    "normalization_max": [
+      480.4685,
+      18.096,
+      6.0
+    ],
+    "hypervolume_reference": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  "instance_25": {
+    "destinations": 25,
+    "preparation_seconds": 0.046005900017917156,
+    "normalization_min": [
+      342.2108,
+      15.169,
+      4.0
+    ],
+    "normalization_max": [
+      502.7637,
+      19.5098,
+      6.0
+    ],
+    "hypervolume_reference": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  }
+}
